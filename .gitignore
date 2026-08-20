@@ -1,0 +1,45 @@
+# Local and incoming data (never commit operational/source data by default)
+data/incoming/**
+!data/incoming/.gitkeep
+data/raw/**
+!data/raw/.gitkeep
+data/source/**
+!data/source/.gitkeep
+data/output/**
+!data/output/.gitkeep
+
+# Compressed source packages
+*.zip
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+secrets/
+*.key
+*.pem
+*.pfx
+*.publishsettings
+local.settings.json
+
+# Python and notebooks
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Local tooling and generated previews
+.artifact-work/
+*.inspect.ndjson
+
+# IDE and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs and temporary files
+*.log
+*.tmp
+~*
